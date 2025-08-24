@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Магазин</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__body">
+    <div class="header__body-inner">
+      <div class="logo">
+        <a href="index.html">
+          <img width="100px" height="100px" src="assets/icon/logo 1.svg" alt="logo_price-drop">
+        </a>
+      </div>
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav class="header__nav" id="nav">
+        <div class="header__nav-item header__nav-dropdown">
+          <a class="header__nav-button" href="#">Пропозиції</a>
+          <div class="dropdown">
+            <a href="coffe.html">Наша кава</a>
+            <a href="mashine.html">Наше обладнання</a>
+          </div>
+        </div>
+        <a class="header__nav-button" href="about_us.html">Про нас</a>
+        <a class="header__nav-button" href="#">Контакти</a>
+        <a class="header__nav-button" href="shop.html">Магазин</a>
+        <div class="cart-icon" onclick="toggleCart()">
+          🛒 <span id="cart-count">0</span>
+        </div>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <div class="products-grid">
+      <div class="product">
+        <div class="contant">
+          <img src="assets/white.svg" alt="">
+          <div>
+            <h3>Gentle Cream</h3>
+            <p>735грн</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава', 735)">Купити</button>
+      </div>
+
+          <div class="product">
+        <div class="contant">
+          <img src="assets/red.svg" alt="">
+          <div>
+            <h3>Caffe Perfetto</h3>
+            <p>735 грн</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава-арабіка', 735)">Купити</button>
+      </div>
+
+      <div class="product">
+        <div class="contant">
+          <img src="assets/black.svg" alt="">
+          <div>
+            <h3>Irish Cream</h3>
+            <p>735 грн</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава-арабіка', 735)">Купити</button>
+      </div>
+    </div>
+   
+    </div
+    
+    >
+    <div class="products-grid">
+      <div class="product">
+        <div class="contant">
+          <img src="assets/aparat1 1.svg" alt="">
+          <div>
+            <h3>TM "Carimali" BlueDot</h3>
+            <p>1450 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('TM Carimali BlueDot', 1450)">Купити</button>
+      </div>
+
+        <div class="product">
+        <div class="contant">
+          <img src="assets/aparat2.svg" alt="">
+          <div>
+            <h3>Carimali BlueDot Plus</h3>
+            <p>1450 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Carimali BlueDot Plus', 1450 )">Купити</button>
+      </div>
+      <div class="product">
+        <div class="contant">
+          <img src="assets/aparat3.svg" alt="">
+          <div>
+            <h3>Rheavendors CINO eC</h3>
+            <p>900 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Carimali BlueDot Plus', 900 )">Купити</button>
+      </div>
+
+      <div class="product">
+        <div class="contant">
+          <img src="assets/aparat4.svg" alt="">
+          <div>
+            <h3>Кавомашина Rheavendors XS Grande</h3>
+            <p>900 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава-арабіка', 900)">Купити</button>
+      </div>
+      <div class="product">
+        <div class="contant">
+          <img src="assets/aparat6.svg" alt="">
+          <div>
+            <h3>Rheavendors laRhea Business Line</h3>
+            <p>900 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава-арабіка', 900)">Купити</button>
+      </div>
+      <div class="product">
+        <div class="contant">
+          <img src="assets/aparat5.svg" alt="">
+          <div>
+            <h3>Rheavendors eC</h3>
+            <p>900 &#8364</p>
+          </div>
+        </div>
+        <button onclick="addToCart('Кава-арабіка', 900)">Купити</button>
+      </div>
+    </div>
+   
+    </div>
+  </main>
+
+  <div class="cart-popup" id="cart">
+    <h2>Кошик</h2>
+    <div id="cart-items"></div>
+    <p class="total">Сума: <span id="total">0</span> грн</p>
+    <a href="buy2.html">Оформити</a>
+  </div>
+
+  <script src="script/bloack/shop.js"></script>
+  <script src="script/bloack/burger_menu.js"></script>
+</body>
+</html>
